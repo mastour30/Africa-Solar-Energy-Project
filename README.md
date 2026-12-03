@@ -29,4 +29,4 @@ and identifies the top 3 investment target countries.
    ```bash
    python main.py
 4. Outputs will be saved in `Data/` (Excel files) and `Outputs/` (charts).
-
+Last reviewed: December 2026
